@@ -1,9 +1,7 @@
-🚚 Transportation Cost & SLA Optimization Analysis
-📌 Project Overview
+Transportation Cost & SLA Optimization Analysis
 
-This project analyzes transportation cost efficiency and SLA (Service Level Agreement) performance across carriers and routes using SQL.
-
-The objective was to identify operational inefficiencies, evaluate cost–reliability tradeoffs, and generate strategic insights from shipment-level data.
+Project Overview
+This project analyzes transportation cost efficiency and SLA (Service Level Agreement) performance across carriers and routes using SQL. The objective was to identify operational inefficiencies, evaluate cost–reliability tradeoffs, and generate strategic insights from shipment-level data.
 
 🎯 Objectives
 
@@ -39,7 +37,7 @@ carrier_name
 route_id
 route_name
 
-Total records analyzed: 500 shipments
+Total records analyzed: 5000 shipments
 
 
 🛠 Tools Used
@@ -79,6 +77,10 @@ Identified routes contributing the highest total transportation spend to priorit
 
 6. Fuel Surcharge Impact
 Measured fuel surcharge as a percentage of total cost to evaluate exposure to fuel price volatility.
+
+## 📊 Dashboard Preview
+
+![SLA Dashboard](Dashboard.png)
 
 🧠 Strategic Insights
 
